@@ -1,0 +1,11 @@
+int main() {
+    int x = 4;
+    bool y= true;
+
+    while(y) {
+    x = x + 1;
+        if(x == 10) then {
+            return x;
+        }
+    }
+}
