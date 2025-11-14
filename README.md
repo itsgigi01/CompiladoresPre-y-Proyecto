@@ -1,11 +1,15 @@
-Repositorio para el proyecto de la materia "Compiladores"
+Proyecto – Compiladores
 
-Integrantes: 
-Gil, Maria de los Ángeles
+Repositorio correspondiente al proyecto de la materia Compiladores.
+
+Integrantes
+
+Gil, María de los Ángeles
+
 Pedernera Cañadas, Candela Nahir
-Galarza, Valentin 
-Rodriguez, Joel Jouse
 
+Galarza, Valentín
 
+Rodríguez, Joel Jouse
 
-Ingeniería en sistemas de información - UnViMe - 2025
+Ingeniería en Sistemas de Información – UnViMe – 2025
